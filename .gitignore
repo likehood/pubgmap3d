@@ -1,29 +1,25 @@
-# Unity
-/[Ll]ibrary/
-/[Tt]emp/
-/[Oo]bj/
-/[Bb]uild/
-/[Bb]uilds/
-/[Ll]ogs/
-/[Uu]ser[Ss]ettings/
-/[Mm]emoryCaptures/
-*.csproj
-!tests/**/*.csproj
-*.sln
-*.unityproj
-*.pidb
-*.booproj
-*.svd
-*.pdb
-*.mdb
-*.opendb
-*.VC.db
+# Unity (unity/)
+/unity/[Ll]ibrary/
+/unity/[Tt]emp/
+/unity/[Oo]bj/
+/unity/[Bb]uild/
+/unity/[Bb]uilds/
+/unity/[Ll]ogs/
+/unity/[Uu]ser[Ss]ettings/
+/unity/[Mm]emoryCaptures/
+/unity/*.csproj
+/unity/*.sln
 .vs/
 .idea/
 .vscode/
+*.pdb
 # .NET 테스트
-tests/**/bin/
-tests/**/obj/
+unity/tests/**/bin/
+unity/tests/**/obj/
 # 로컬 데이터 (높이맵·리플레이 캐시)
-/Assets/StreamingAssets/terrain/*.png
-/Assets/StreamingAssets/replays/
+/unity/Assets/StreamingAssets/terrain/*.png
+/unity/Assets/StreamingAssets/replays/
+# web (three.js)
+web/node_modules/
+web/dist/
+web/public/terrain/*.png

@@ -1,0 +1,43 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #9fd8f0;
+  font-family: "Pretendard", "Noto Sans KR", "Apple SD Gothic Neo", system-ui, sans-serif; }
+html.transparent, html.transparent body { background: transparent; }
+#app, #app canvas { position: fixed; inset: 0; }
+.labels { position: fixed !important; inset: 0; pointer-events: none; }
+
+.team-tag {
+  font-weight: 800; font-size: 13px; color: #fff; padding: 2px 8px; border-radius: 8px;
+  border: 2.5px solid #16161a; text-shadow: 0 1px 0 rgba(0,0,0,.45); letter-spacing: .5px;
+  box-shadow: 0 3px 0 #16161a;
+}
+
+.hud { position: fixed; z-index: 10; color: #16161a; }
+.noui .hud { display: none; }
+
+.top-left {
+  top: 18px; left: 18px; background: #fffdf6; border: 3px solid #16161a; border-radius: 14px;
+  padding: 10px 14px; box-shadow: 0 5px 0 #16161a; min-width: 210px;
+}
+.map { font-size: 12px; font-weight: 700; opacity: .65; }
+.row { display: flex; align-items: baseline; gap: 10px; }
+.time { font-size: 26px; font-weight: 900; font-variant-numeric: tabular-nums; }
+.speed { font-size: 14px; font-weight: 800; color: #e2412f; }
+.alive { font-size: 14px; font-weight: 700; }
+.mode { margin-top: 4px; font-size: 12px; font-weight: 800; display: inline-block;
+  background: #ffd23d; border: 2px solid #16161a; border-radius: 6px; padding: 1px 6px; }
+
+.feed { top: 18px; right: 18px; display: flex; flex-direction: column; gap: 6px; align-items: flex-end; }
+.kill {
+  background: #fffdf6; border: 2.5px solid #16161a; border-radius: 10px; padding: 4px 10px;
+  font-size: 13px; box-shadow: 0 3px 0 #16161a; transition: opacity .6s;
+}
+.kill b { -webkit-text-stroke: .3px #16161a; }
+.kill .w { font-size: 11px; font-weight: 700; background: #16161a; color: #fff; border-radius: 4px; padding: 0 5px; margin: 0 4px; }
+.kill.old { opacity: .45; }
+
+.bottom { left: 18px; right: 18px; bottom: 14px; }
+.bottom input { width: 100%; accent-color: #e2412f; }
+.help { font-size: 11px; font-weight: 700; color: #16161a; opacity: .7; margin-top: 2px; }
+
+.status { position: fixed; inset: 0; display: none; place-items: center; text-align: center; padding-top: 40vh;
+  font-size: 18px; font-weight: 800; color: #16161a; z-index: 20; }

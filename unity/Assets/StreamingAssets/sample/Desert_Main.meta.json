@@ -1,0 +1,35 @@
+{
+  "kind": "pubg-terrain-heightmap",
+  "version": 1,
+  "source": "telemetry",
+  "mapName": "Desert_Main",
+  "worldCm": 816000,
+  "res": 256,
+  "cellCm": 3187.5,
+  "origin": "top-left, x right, y down (same as telemetry)",
+  "zUnitCm": 10,
+  "pngEncoding": {
+    "offset": 32768,
+    "nodata": 0,
+    "formula": "zCm = (value - offset) * zUnitCm; value 0 = no data"
+  },
+  "zMinM": -16.2,
+  "zMaxM": 237.2,
+  "percentile": 0.1,
+  "minSamples": 1,
+  "fillPasses": 4,
+  "matches": 1,
+  "samples": 33243,
+  "cellsMeasured": 1181,
+  "cellsInterpolated": 2860,
+  "coverage": 6.17,
+  "stats": {
+    "used": 33243,
+    "airborne": 2086,
+    "vehicle": 7240,
+    "outside": 0,
+    "noZ": 0
+  },
+  "warnings": [],
+  "builtAt": "2026-12-13T12:44:45.612Z"
+}

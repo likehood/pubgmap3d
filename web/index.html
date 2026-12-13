@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>pubgmap3d</title>
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <div id="app"></div>
+
+  <div class="hud top-left">
+    <div id="map" class="map"></div>
+    <div class="row"><span id="time" class="time">00:00</span><span id="speed" class="speed"></span></div>
+    <div id="alive" class="alive"></div>
+    <div id="mode" class="mode"></div>
+  </div>
+
+  <div id="feed" class="hud feed"></div>
+
+  <div class="hud bottom">
+    <input id="seek" type="range" min="0" max="100" value="0" step="1" />
+    <div class="help">Space 재생 · ←/→ 10초 · ↑/↓ 배속 · F1 전체 · F2 자기장 · 1~9 n위 팀 · H UI 숨김 · 드래그 회전 · 휠 확대</div>
+  </div>
+
+  <div id="status" class="status"></div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
