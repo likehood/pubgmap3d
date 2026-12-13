@@ -1,0 +1,45 @@
+{
+  "frameCount": 163,
+  "step": 10,
+  "quant": 10000,
+  "zUnitCm": 10,
+  "players": 64,
+  "p0": {
+    "name": "T7_Player0",
+    "from": 0,
+    "to": 100,
+    "x": [
+      7972,
+      7265,
+      6559
+    ],
+    "y": [
+      10000,
+      9242,
+      7625
+    ],
+    "z": [
+      15021,
+      15021,
+      15021
+    ]
+  },
+  "events": 3259,
+  "plane": {
+    "x1": 3228,
+    "y1": 0,
+    "x2": 7596,
+    "y2": 10000,
+    "points": 64,
+    "fromT": 16,
+    "toT": 60,
+    "z": 15021
+  },
+  "winnerPlayers": 4,
+  "heightProbe": {
+    "col": 139,
+    "row": 12,
+    "zCm": 8800
+  },
+  "heightMeasured": 1181
+}

@@ -1,0 +1,29 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+*.csproj
+!tests/**/*.csproj
+*.sln
+*.unityproj
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.idea/
+.vscode/
+# .NET 테스트
+tests/**/bin/
+tests/**/obj/
+# 로컬 데이터 (높이맵·리플레이 캐시)
+/Assets/StreamingAssets/terrain/*.png
+/Assets/StreamingAssets/replays/

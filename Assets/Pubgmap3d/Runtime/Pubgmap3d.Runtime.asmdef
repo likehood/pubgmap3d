@@ -1,0 +1,14 @@
+{
+  "name": "Pubgmap3d.Runtime",
+  "rootNamespace": "Pubgmap3d",
+  "references": [ "Pubgmap3d.Core" ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
